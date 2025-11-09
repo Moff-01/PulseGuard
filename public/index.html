@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>PulseGuard — Honeypot Scanner</title>
+  <link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+  <header class="hero">
+    <div class="left">
+      <img src="/logo.png" alt="PulseGuard" class="logo"/>
+      <div class="title">
+        <h1>PulseGuard</h1>
+        <p class="tag">Track your trades instantly — protect PulseChain</p>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#" id="aboutBtn">About</a>
+      <a href="#" id="docsBtn">Docs</a>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="search">
+      <input id="addr" type="text" placeholder="Paste token contract address (0x...)" />
+      <button id="scanBtn">Scan</button>
+    </section>
+
+    <section id="result" class="result hidden">
+      <h2>Scan result</h2>
+      <div id="card" class="card"></div>
+    </section>
+
+    <section id="about" class="modal hidden">
+      <div class="modal-inner">
+        <h3>About PulseGuard</h3>
+        <p>PulseGuard runs static on-chain checks for suspicious tokens — owner checks, bytecode heuristics, and quick liquidity links. This starter does not perform fork simulations.</p>
+        <button id="closeAbout">Close</button>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>Links: <a id="ps" href="#" target="_blank">PulseScan</a> • <a id="pt" href="#" target="_blank">pump.tires</a> • <a id="ds" href="#" target="_blank">DexScreener</a></p>
+    </footer>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
